@@ -1,0 +1,5 @@
+.page-container { max-width: 600px; margin: 40px auto; padding: 30px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.page-container h2 { margin-bottom: 25px; color: #2c3e50; }
+.book-form { display: flex; flex-direction: column; gap: 15px; }
+.charge-display { padding: 15px; background: #e8f5e9; border-radius: 6px; font-size: 18px; color: #2e7d32; }
+.success-message { color: #28a745; background: #d4edda; padding: 10px; border-radius: 4px; }

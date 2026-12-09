@@ -1,0 +1,4 @@
+.agent-desc { color: #666; margin-bottom: 20px; }
+.agent-placeholder { background: #f8f9fa; padding: 20px; border-radius: 8px; border: 2px dashed #dee2e6; }
+.agent-form { margin-top: 15px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.success-message { color: #28a745; background: #d4edda; padding: 10px; border-radius: 4px; margin-bottom: 15px; }
